@@ -2,11 +2,16 @@
 
 Welcome to **Destiny 2 Codex (D2Codex)**, an offline-first build planner, `0-200` Armor 3.0 bottleneck solver, PvE/PvP math lab, and farming companion for *Destiny 2* across Android phones, tablets, and round Wear OS watches.
 
-- **Latest Android APK (`v0.0.1.002`):** [Destiny2Codex-direct-v0.0.1.002.apk](apk/Destiny2Codex-direct-v0.0.1.002.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/Destiny2CodexAPK/releases/latest)
+- **Latest Android APK (`v0.0.1.003`):** [Destiny2Codex-direct-v0.0.1.003.apk](apk/Destiny2Codex-direct-v0.0.1.003.apk) · [**Download Latest Release**](https://github.com/foxstrodon-prog/Destiny2CodexAPK/releases/latest)
 
 ---
 
 ## Recent Releases
+
+### v0.0.1.003 (Build #3)
+
+- **In-Progress Builds Survive Restarts:** Your build in progress is now saved automatically while you edit and restored if Android restarts or closes the app. Build Lab shows a `Draft restored` bar with a `Start over` action when a working draft returns, while keeping saved builds and exclusions unchanged.
+- **Build & Stability Updates:** Moved to stable Android build tooling and expanded automated lint checks across release builds.
 
 ### v0.0.1.002 (Build #2)
 
@@ -28,7 +33,7 @@ Welcome to **Destiny 2 Codex (D2Codex)**, an offline-first build planner, `0-200
 ## Installation & Updating
 
 1. Download the latest `.apk` from [**Releases**](https://github.com/foxstrodon-prog/Destiny2CodexAPK/releases/latest) onto your Android device (`Android 8.0+`).
-2. Open the `.apk` to install **Destiny 2 Codex `v0.0.1.002`**.
+2. Open the `.apk` to install **Destiny 2 Codex `v0.0.1.003`**.
 3. Open **Settings > Check for Updates Now** to check for newer releases directly on-device.
 
 ---
